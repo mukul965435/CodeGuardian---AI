@@ -1,33 +1,37 @@
-# CodeGuardian AI Code Reviewer
+# CodeGuardian – AI Code Reviewer
 
-A premium web application for advanced code analysis, feedback, and optimization.
+CodeGuardian is an AI-powered code review tool that analyzes code quality, performance, security, and best practices using LLM models.
 
 ## Features
 
-- **Multi-language Editor**: Powered by Monaco Editor (the heart of VS Code).
-- **AI Review Panel**: Get detailed feedback on performance, security, and maintainability.
-- **One-Click Fix**: Automatically optimize your code and see the changes side-by-side.
-- **Customizable Experience**: Dark mode, adjustable font sizes, and multiple themes.
-- **Responsive Design**: Modern, glassmorphic UI that works on all screen sizes.
+- AI-powered code review
+- Code quality scoring
+- Performance analysis
+- Security suggestions
+- Multi-language support
+- Code fixing with AI
+- Clean modern UI
 
 ## Tech Stack
 
-- **Frontend**: React.js, Tailwind CSS
-- **Editor**: Monaco Editor
-- **Animations**: Framer Motion
-- **Icons**: Lucide React
-- **Diff Tool**: React Diff Viewer Continued
+Frontend:
+- React.js
+- Tailwind CSS
+- Vite
 
-## Getting Started
+AI:
+- LLM API Integration
 
-1. Install dependencies:
-   ```bash
-   npm install
-   ```
+## How it Works
 
-2. Run the development server:
-   ```bash
-   npm run dev
-   ```
+1. Write or paste your code
+2. Select programming language
+3. Click "Review Code"
+4. AI analyzes and provides suggestions
 
-3. Open your browser to `http://localhost:5173`.
+## Future Improvements
+
+- Authentication system
+- GitHub repository scanning
+- Code history tracking
+- SaaS subscription model
